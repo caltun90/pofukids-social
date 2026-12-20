@@ -217,5 +217,35 @@
   "url": "https://raw.githubusercontent.com/caltun90/pofukids-social/main/media/photo_steps.mp4",
   "text": "Pizza night, little chef style! 🍕 Dough, sauce, toppings, oven, slice. Following steps one at a time is a real early learning skill.\n\nFree on the App Store, link in bio.\n\n#PofuKids #kidsapp #pretendplay #preschoolactivities #learningthroughplay",
   "photo_source": "single_steps.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "21:00",
+  "file": "reel12_coloring_v2.mp4",
+  "kind": "reel",
+  "url": "https://raw.githubusercontent.com/caltun90/pofukids-social/main/media/reel12_coloring_v2.mp4",
+  "text": "Rainy-day idea for little hands 🎨 (repeat)",
+  "buffer_id": "6b281d00d041768ecbcc326c",
+  "repeat": true
+ },
+ {
+  "date": "2026-12-22",
+  "time": "21:00",
+  "file": "reel9_hideseek_v2.mp4",
+  "kind": "reel",
+  "url": "https://raw.githubusercontent.com/caltun90/pofukids-social/main/media/reel9_hideseek_v2.mp4",
+  "text": "Peekaboo, where did they go? 🙈 (repeat)",
+  "buffer_id": "6b281d06544619e1602b47e0",
+  "repeat": true
+ },
+ {
+  "date": "2026-12-23",
+  "time": "21:00",
+  "file": "reel22_puzzle_v2.mp4",
+  "kind": "reel",
+  "url": "https://raw.githubusercontent.com/caltun90/pofukids-social/main/media/reel22_puzzle_v2.mp4",
+  "text": "Find the missing piece 🧩 (repeat)",
+  "buffer_id": "6b281d07cdca2b4c2aa31b2b",
+  "repeat": true
  }
 ]
