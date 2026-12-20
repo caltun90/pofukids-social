@@ -247,5 +247,14 @@
   "text": "Find the missing piece 🧩 (repeat)",
   "buffer_id": "6b281d07cdca2b4c2aa31b2b",
   "repeat": true
+ },
+ {
+  "date": "2026-12-24",
+  "time": "21:00",
+  "file": "reel40_sampler1.mp4",
+  "kind": "reel",
+  "url": "https://raw.githubusercontent.com/caltun90/pofukids-social/main/media/reel40_sampler1.mp4",
+  "text": "Three little games, one cozy app (sampler of reel8/24/25)",
+  "buffer_id": "6b281d8acdca2b4c2aa34895"
  }
 ]
